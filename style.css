@@ -246,45 +246,46 @@ rotate: -3deg;
     z-index: 3;
     display: none;
 }
+
 .modal-window {
+    overflow-y: hidden;
     position: fixed;
     z-index: 4;
     width: 512px;
-    height: 823px;
+    max-width: 90vw;
+    max-height: 90vh;
+    box-sizing: border-box;
+    padding: 32px 40px;
     background: white;
-    opacity: 1;
-    top: 55px;
-    left: 37%;
-    bottom: 55px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     display: none;
+    flex-direction: column;
+    align-items: center;
     border-radius: 48px;
     box-shadow: 0px 10px 30px rgba(45, 47, 47, 0.5);
-
-    
-
 }
+
 .modal-window-close {
-    position: relative;
+    position: absolute;
+    top: 24px;
+    right: 24px;
     background: #F0F1F1;
     border: none;
     width: 40px;
     height: 40px;
     border-radius: 9999px;
-    left: 446px;
-    top: 24px;
     cursor: pointer;
     transition: 0.3s;
 }
 
-.modal-window-close:active{
-    width: 35px;
-    height: 35px;
-}
+.modal-window-close:active {
 
+}
 .modal-window-shoe-photo {
-    position: relative;
-    top: 38px;
-    left: 141px;
+    display: block;
+    margin: 10px auto 0;
     width: 216px;
     height: 216px;
     border-radius: 48px;
@@ -294,10 +295,9 @@ rotate: -3deg;
     rotate: 6deg;
 }
 
-.modal-window-shoe-photo:hover{
+.modal-window-shoe-photo:hover {
     box-shadow: 0px 10px 40px 15px rgba(254, 151, 60, 0.4);
 }
-
 
 .modal-window-limited-tag {
     position: relative;
@@ -305,123 +305,111 @@ rotate: -3deg;
     height: 30px;
     background: linear-gradient(to right, #ff9100, #fec13c);
     text-align: center;
-    padding-top: 11px;
+    line-height: 30px;
     font-family: 'Space Grotesk';
     color: #5e2d00;
     font-size: 16px;
     font-weight: bold;
-    line-height: 24px;
     border-radius: 9999px;
     border: 3px solid white;
     rotate: -12deg;
-    left: 275px;
+    margin-top: -40px;
+    margin-left: 140px;
     box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.1);
 }
 
-.modal-window-limited-tag-sparkle{
+.modal-window-limited-tag-sparkle {
     width: 7px;
     height: 40px;
     position: absolute;
-    top: 290px;
+    top: 0;
+    left: 0;
     background: white;
-    left: 280px;
     rotate: -12deg;
     border: none;
     opacity: 0;
     animation: SparkleTag 5s infinite;
-
 }
 
 @keyframes SparkleTag {
-    0%{
+    0% {
         opacity: 0.1;
-        left: 270px;
-        top: 285px;
-
+        transform: translateX(0);
     }        
-
-    100%{
+    100% {
         opacity: 0.4;
-        left: 380px;
-        top: 263px;
-        
+        transform: translateX(100px);
     }
 }
 
 .modal-window-drops {
-    position: relative;
     color: #2D2F2F;
     text-transform: uppercase;
     font-family: 'Space Grotesk';
     font-size: 36px;
-    top: 15px;
-    left: 125px;
     font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
 }
+
 .modal-window-about-prize {
-    position: relative;
-    top: 10px;
     font-family: 'Be Vietnam Pro';
     text-align: center;
-    left: -10px;
     color: #5A5C5C;
     line-height: 26px;
+    margin-top: 8px;
 }
+
 .modal-window-off {
     background: #F0F1F1;
-    width: 430px;
+    width: 100%;
     height: 118px;
-    position: relative;
-    top: 50px;
-    left: 40px;
     border-radius: 32px;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
+
 .modal-window-off-price {
-    position: relative;
     font-size: 48px;
     font-family: 'Space Grotesk';
     font-weight: bold;
     color: #8D4A00;
-    top: 24px;
-    left: 164px;
+    line-height: 1;
 }
+
 .modal-window-off-price-desc {
-    position: relative;
     font-weight: bold;
     font-size: 12px;
     font-family: 'Be Vietnam Pro';
     color: #5A5C5C;
-    top: 20px;
-    left: 128px;
+    margin-top: 6px;
     letter-spacing: 1.2px;
 }
+
 .modal-window-goiteens-style-btn {
-    position: relative;
-    width: 430px;
+    width: 100%;
     height: 62px;
     border: none;
-    align-items: center;
     border-radius: 9999px;
     color: #2D2F2F;
     font-size: 20px;
     font-weight: bold;
     font-family: 'Space Grotesk';
     letter-spacing: 2px;
-    left: 40px;
-    top: 80px;
-}
-
-.modal-window-goiteens-style-btn-icon{
-    position: relative;
-    top: 1px;
+    margin-top: 20px;
+    cursor: pointer;
 }
 
 .modal-window-copy-code {
-    position: relative;
-    width: 430px;
+    width: 100%;
     height: 68px;
+    display: flex;
+    justify-content: center;
     align-items: center;
-    padding-left: 30px;
+    gap: 10px;
     cursor: pointer;
     border-radius: 9999px;
     border: none;
@@ -430,21 +418,12 @@ rotate: -3deg;
     font-size: 18px;
     background: #8D4A00;
     color: #FFF0E7;
-    left: 40px;
-    top: 90px;
+    margin-top: 16px;
     transition: 0.3s;
 }
 
-.modal-window-copy-code:active{
-    width: 400px;
-    height: 65px;
-    left: 50px;
-}
-
-.modal-window-copy-code-icon{
-    position: absolute;
-    left: 145px;
-    top: 25px;
+.modal-window-copy-code:active {
+    transform: scale(0.98);
 }
 
 .modal-window-validation-time {
@@ -454,7 +433,6 @@ rotate: -3deg;
     font-size: 10px;
     line-height: 15px;
     letter-spacing: 1px;
-    position: absolute;
-    top: 796px;
-    left: 145px;
+    text-align: center;
+    margin-top: 16px;
 }
