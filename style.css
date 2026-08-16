@@ -1,7 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Diplomata&family=Space+Grotesk:wght@300..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Diplomata&family=Space+Grotesk:wght@300..700&display=swap');
 
 
 
@@ -15,7 +13,6 @@
 
 body{
     width: 100%;
-    background-color: #f5f5f5;
 }
 
 .page-wrapper {
@@ -98,16 +95,16 @@ body{
 }
 
 .main {
+        background-color: rgba(246, 246, 246, 1);
 
 }
 
 
 .section-one {
-    background: radial-gradient(circle at center 40%, rgba(253, 211, 77, 0.20) 0%, rgba(246, 246, 246, 1) 15%);
+    background: radial-gradient(circle at center 45%, rgba(253, 211, 77, 0.20) 5%, rgba(246, 246, 246, 1) 25%);
     padding-top: 174px; 
     padding-left: 250px;
 }
-
 
 
 .renaissance {
@@ -428,7 +425,6 @@ rotate: -3deg;
 .modal-window-copy-code:active {
     transform: scale(0.98);
 }
-
 .modal-window-validation-time {
     color: #5a5c5c7a;
     text-transform: uppercase;
@@ -440,37 +436,57 @@ rotate: -3deg;
     margin-top: 16px;
 }
 
-/* <--------section-2----------> */
+
+
+/* Section-two */
 
 .section-two{
-    background-color: #f5f5f5;
+    background-color: rgba(246, 246, 246, 1);
 }
 
 .section-2-content{
     padding-top: 200px;
+    
 }
 
 .section-2-title-text{
     margin-left: 250px;
-    font-size: 50px;
+    font-size: 60px;
+    color: #2D2F2F;
     font-family: 'Space Grotesk';
+    letter-spacing: -3px;
+    line-height: 60px;
 }
 
 .section-2-description-text{
     margin-top: 30px;
     margin-left: 250px;
+    font-size: 20px;
     font-family: 'Be Vietnam Pro';
+    font-weight: 300;
+    color: #5A5C5C;
+    line-height: 32.5px;
+    letter-spacing: 0px;
     
+}
+
+
+.section-2-description-text-highlight{
+    color: #2D2F2F;
+    font-weight: 500;
 }
 
 .section-2-fact-text{
     margin-top: 35px;
     margin-left: 250px;
+    font-weight: 500;
+    color: #2D2F2F;
+    font-size: 24px;
+    line-height: 32px;
     font-family: 'Space Grotesk';
     border-left: 3px solid #FE973C;
     padding-left: 25px;
 }
-
 
 
 .section-2-quotes-text{
@@ -478,6 +494,33 @@ rotate: -3deg;
     margin-left: 270px;
     font-family: 'Space Grotesk';
     position: absolute;
+}
+
+.section-2-quotes-text-one{
+font-family: 'Space Grotesk';
+color: #2D2F2F;
+letter-spacing: 1.4px;
+font-size: 14px;
+margin-left: 16px;
+}
+
+.section-2-quotes-text-two{
+font-family: 'Space Grotesk';
+color: #2D2F2F;
+letter-spacing: 1.4px;
+font-size: 14px;
+margin-left: 16px;
+margin-top: 24px;
+
+}
+
+.section-2-quotes-text-three{
+font-family: 'Space Grotesk';
+color: #2D2F2F;
+letter-spacing: 1.4px;
+font-size: 14px;
+margin-left: 16px;
+margin-top: 24px;
 }
 
 .section-2-quotes-text ::before{
@@ -498,7 +541,7 @@ rotate: -3deg;
     margin-left: 1100px;
     margin-top: -450px;
     border-radius: 30px;
-    width: 475px;
-    height: 600px;
+    width: 552px;
+    height: 736px;
     
 }

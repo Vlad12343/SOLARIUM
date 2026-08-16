@@ -6,34 +6,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SOLARIUM</title>
     <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./script.js">
 </head>
 
 <body>
     <div class="page-wrapper">
         <div class="container">
-            <header class="header">
+            <header class="header" id="header">
                 <h4 class="shop-logo">SOLARIUM</h4>
                 <nav class="nav">
                     <ul class="nav-list">
                         <li class="nav-list-item">
-                            <a href="#Trends" class="nav-list-item-link">Trends</a>
+                            <a href="#section-2" class="nav-list-item-link">Trends</a>
                         </li>
                         <li class="nav-list-item">
-                            <a href="#Archives" class="nav-list-item-link">Archives</a>
+                            <a href="" class="nav-list-item-link">Archives</a>
                         </li>
                         <li class="nav-list-item">
-                            <a href="#Drops" class="nav-list-item-link">Drops</a>
+                            <a href="" class="nav-list-item-link">Drops</a>
                         </li>
                         <li class="nav-list-item">
-                            <a href="#Community" class="nav-list-item-link">Community</a>
+                            <a href="" class="nav-list-item-link">Community</a>
                         </li>
                     </ul>
                 </nav>
                 <button class="join-the-club-btn">Join the Club</button>
             </header>
             <main class="main">
-                <section class="section-one">
+                <section class="section-one" id="section-one">
                     <div class="renaissance">
                         The Y2K Renaissance
                     </div>
@@ -43,14 +42,14 @@
                     <p class="main-subtitle">Your Style — Your Rules. Curating the sun- <br>
                         drenched aesthetics of the millennium for the <br>
                         modern concrete jungle.</p>
-                    <button class="explore-archive-btn">Explore Archive <img src="./assets/arrow.png" alt=""
+                    <button class="explore-archive-btn">Explore Archive <img src="./arrow.png" alt=""
                             class="explore-archive-btn-arrow"></button>
-                    <button class="view-drops-btn">View Drops</button>
+                    <button class="view-drops-btn">View Drops <a href="#header"></a></button>
                     <div class="black-sneakers">
-                        <img src="./assets/Sneakers detail.png" alt="black Sneakers" class="black-sneaker-img">
+                        <img src="./Sneakers-detail.jpg" alt="black Sneakers" class="black-sneaker-img">
                     </div>
                     <div class="sweatshirt-wear">
-                        <img src="./assets/Streetwear photography.png" alt="a man with a sweatshirte"
+                        <img src="./Streetwear-photography.jpg" alt="a man with a sweatshirt"
                             class="sweatshirt-wear-img">
                     </div>
 
@@ -64,8 +63,8 @@
 
                     <div class="blur"></div>
                     <div class="modal-window">
-                        <button class="modal-window-close"><img src="./assets/cross.png" alt=""></button> <br>
-                        <img class="modal-window-shoe-photo" src="./assets/shoe-sd.jpg" alt="">
+                        <button class="modal-window-close"><img src="./cross.png" alt=""></button> <br>
+                        <img class="modal-window-shoe-photo" src="./shoe-sd.jpg" alt="">
                         <div class="modal-window-limited-tag">LIMITED</div>
                         <div class="modal-window-limited-tag-sparkle"></div>
                         <h2 class="modal-window-drops">Secret Drop!</h2>
@@ -78,19 +77,17 @@
                             <div class="modal-window-off-price">-15%</div>
                             <p class="modal-window-off-price-desc">OFF YOUR NEXT ORDER</p>
                         </div>
-                        <button class="modal-window-goiteens-style-btn"><img src="./assets/style.png" alt="" class="modal-window-goiteens-style-btn-icon" > GOITEENS-STYLE</button>
-                        <button class="modal-window-copy-code"><img src="./assets/copy.png" alt="" class="modal-window-copy-code-icon">Copy Code</button>
+                        <button class="modal-window-goiteens-style-btn"><img src="./style.png" alt="" class="modal-window-goiteens-style-btn-icon" > GOITEENS-STYLE</button>
+                        <button class="modal-window-copy-code"><img src="./copy.png" alt="" class="modal-window-copy-code-icon">Copy Code</button>
                         <p class="modal-window-validation-time">Valid for the next 24 hours only</p>
                     </div>
                 </section>
-            </main>
-
                 <!-- <-----------section-2----------->
 
-            <section class="section-2" id="Trends">
+            <section class="section-2">
                 <div class="section-2-content"></div>
                 <div class="section-2-title">
-                    <h1 class="section-2-title-text">What is Y2K and why <br>is it a hit again?</h1>
+                    <h1 class="section-2-title-text" id="section-2">What is Y2K and why <br>is it a hit again?</h1>
                 </div>
                 <div class="section-2-description">
                     <h3 class="section-2-description-text">Fashion is cyclical, and today Gen Z is setting the new <br>rules. We mix vintage vibes with modern aesthetics. The <br>main rule of modern streetwear is <span class="section-2-description-text-highlight">absolute freedom of <br>self-expression.</span></h3>
@@ -100,15 +97,16 @@
                 </div>
                 <div class="section-2-quotes">
                     <h4 class="section-2-quotes-text">
-                        <p>LAYERING IN EVERYTHING</p>
-                        <p>OVERSIZED FIT</p>
-                        <p>BRIGHT AND ACID COLOR ACCENTS</p>
+                        <p class="section-2-quotes-text-one">LAYERING IN EVERYTHING</p>
+                        <p class="section-2-quotes-text-two">OVERSIZED FIT</p>
+                        <p class="section-2-quotes-text-three">BRIGHT AND ACID COLOR ACCENTS</p>
                     </h4>
                 </div>
                 <div class="section-2-girl">
-                    <img src="./assets/Girl-sitting.png" alt="Girl-sitting" class="section-2-girl-img">
+                    <img src="../Girl-sitting.png" alt="Girl-sitting" class="section-2-girl-img">
                 </div>
             </section>
+            </main>
         </div>
     </div>
     <script src="./script.js"></script>
